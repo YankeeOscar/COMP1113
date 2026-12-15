@@ -1,7 +1,6 @@
-rows = int(input("Enter the number of rows: "))
-columns = int(input("Enter the number of columns: "))
-
-for i in range(rows):
-    for j in range(1, columns + 1):
+row = int(input("Enter row: "))
+colm = int(input("Enter column: "))
+for i in range(1, row + 1):
+    for j in range(1, colm + 1):
         print(j, end=" ")
     print()
