@@ -1,7 +1,7 @@
-time = int(input("Enter a for timer: "))
+time = int(input("Enter the time: "))
 
-while time > 0:
+while time >= 0:
     print(time)
     time -= 1
 
-print("Time's up")
+print("time is up")
